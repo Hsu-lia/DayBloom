@@ -20,9 +20,55 @@ DayBloom is a full-stack productivity web application that brings tasks, recurri
 | **Personal accounts** | Sign up, sign in, manage a profile image, and keep each user's content separate. |
 | **Responsive UI** | Use the app from desktop and mobile browsers. |
 
-## 📸 Screenshots
+## 📸 Application screenshots
 
-Real application screenshots are being prepared. This section will show the **Dashboard**, **Tasks**, **Calendar**, **Notes**, and **My Progress** pages, with a mobile preview.
+Actual screenshots of the DayBloom beta — not mockups.
+
+### 1. Dashboard
+A pastel glassmorphism overview with daily task lists, goal progress, streaks, and a mini-calendar.
+
+![DayBloom dashboard with daily tasks, progress, and mini-calendar](screenshots/dashboard.png)
+
+### 2. Task management and recurring schedules
+Weekly, monthly, and yearly task planning alongside recurring-task controls.
+
+![DayBloom tasks page with task forms and recurring schedule management](screenshots/tasks.png)
+
+### 3. Calendar
+Monthly schedule indicators and a selected day's tasks.
+
+![DayBloom monthly calendar and daily tasks](screenshots/calendar.png)
+
+### 4. Trash and restore
+Recover accidentally deleted tasks or remove them permanently.
+
+![DayBloom trash page with restore and permanent deletion actions](screenshots/trash.png)
+
+### 5. Notes
+A colorful notes board and the note creation editor.
+
+![DayBloom notes board with colorful notes](screenshots/notes-board.png)
+
+![DayBloom note editor](screenshots/notes-editor.png)
+
+### 6. My Progress
+Completion summaries, weekly consistency, and completion trends.
+
+![DayBloom progress summary and weekly completion chart](screenshots/progress.png)
+
+### 7. Mobile experience
+A responsive dashboard and collapsible navigation menu.
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/mobile-dashboard.jpg" alt="DayBloom mobile dashboard" width="260"></td>
+    <td align="center"><img src="screenshots/mobile-menu.jpg" alt="DayBloom mobile navigation sidebar" width="260"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Mobile dashboard</sub></td>
+    <td align="center"><sub>Mobile menu</sub></td>
+  </tr>
+</table>
 
 ## 🛠️ Technology
 
