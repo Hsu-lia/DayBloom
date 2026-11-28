@@ -1,7 +1,7 @@
 # 🌸 DayBloom
 ### A cozy productivity workspace for your everyday plans
 
-[**Try the live app**](https://productivity-app.vercel.app) · **Status:** Public beta · **Source code:** Private
+[**Try the live app**](https://productivity-app-zeta-gilt.vercel.app/) · **Status:** Public beta · **Source code:** Private
 
 DayBloom is a full-stack productivity web application that brings tasks, recurring schedules, notes, a calendar, and progress tracking into one organized workspace. It features a pastel, glassmorphism-inspired interface and supports separate, private accounts for each user.
 
@@ -46,7 +46,7 @@ Real application screenshots are being prepared. This section will show the **Da
 
 ## 🚀 Live beta
 
-**[Open DayBloom](https://productivity-app.vercel.app)**
+**[Open DayBloom](https://productivity-app-zeta-gilt.vercel.app/)**
 
 DayBloom is currently available for small-group testing. You can create an account and explore the app. As with any beta project, avoid storing highly sensitive information while testing.
 
